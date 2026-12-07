@@ -37,7 +37,6 @@ $status = isset($_GET['status']) ? $_GET["status"] : "";
 </head>
 <body>
     <h1>Login</h1>
-
     <?php if ($error !== "") { ?> 
     <p class="gagal"><?php echo htmlspecialchars($error); ?></p>
     <?php } elseif ($status === "logout") { ?>
